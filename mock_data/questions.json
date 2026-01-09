@@ -1,0 +1,67 @@
+[
+  {
+    "id": "math_001",
+    "subject": "数学",
+    "grade": "三年级",
+    "question": "小明有 5 个苹果，吃了 2 个，还剩几个？",
+    "answer": "3",
+    "knowledge_points": ["减法", "应用题"],
+    "difficulty": "简单"
+  },
+  {
+    "id": "math_002",
+    "subject": "数学",
+    "grade": "四年级",
+    "question": "一个长方形的长是 8 厘米，宽是 5 厘米，周长是多少？",
+    "answer": "26",
+    "knowledge_points": ["长方形", "周长公式"],
+    "difficulty": "中等"
+  },
+  {
+    "id": "math_003",
+    "subject": "数学",
+    "grade": "三年级",
+    "question": "妈妈买了 3 袋糖，每袋 6 颗，一共有多少颗糖？",
+    "answer": "18",
+    "knowledge_points": ["乘法", "应用题"],
+    "difficulty": "简单"
+  },
+  {
+    "id": "math_004",
+    "subject": "数学",
+    "grade": "五年级",
+    "question": "一个班级有 40 个学生，其中 3/5 是女生，女生有多少人？",
+    "answer": "24",
+    "knowledge_points": ["分数", "分数乘法"],
+    "difficulty": "中等"
+  },
+  {
+    "id": "chinese_001",
+    "subject": "语文",
+    "grade": "二年级",
+    "question": "请解释词语：五彩缤纷",
+    "answer": "形容颜色繁多，非常好看",
+    "knowledge_points": ["词语理解"],
+    "difficulty": "简单"
+  },
+  {
+    "id": "chinese_002",
+    "subject": "语文",
+    "grade": "四年级",
+    "question": "仿写句子：春天来了，花儿开了。",
+    "answer": "示例：夏天到了，荷花开了。",
+    "knowledge_points": ["句式仿写"],
+    "difficulty": "中等"
+  },
+  {
+    "id": "english_001",
+    "subject": "英语",
+    "grade": "三年级",
+    "question": "翻译：I have a dog.",
+    "answer": "我有一只狗。",
+    "knowledge_points": ["基础翻译", "have 用法"],
+    "difficulty": "简单"
+  }
+]
+
+
